@@ -1,3 +1,5 @@
+{
+  "extends": "./.orca/types/tsconfig.json",
   "compilerOptions": {
     "typeRoots": [
       "./.orca/types",
@@ -13,3 +15,7 @@
       "node"
     ]
   },
+  "include": [
+    "src"
+  ]
+}
