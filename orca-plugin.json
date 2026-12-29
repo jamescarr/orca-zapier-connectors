@@ -4,6 +4,7 @@
   "name": "Zapier Connectors",
   "version": "0.1.0",
   "description": "Connect Zapier once and every Orca agent can use your Zapier apps, through the official Zapier SDK MCP server.",
+  "license": "MIT",
   "author": {
     "name": "James Carr"
   },
