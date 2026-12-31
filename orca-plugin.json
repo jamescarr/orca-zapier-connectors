@@ -1,0 +1,43 @@
+{
+  "manifestVersion": 2,
+  "id": "zapier-connectors",
+  "name": "Zapier Connectors",
+  "version": "0.1.0",
+  "description": "Connect Zapier once and every Orca agent can use your Zapier apps, through the official Zapier SDK MCP server.",
+  "license": "MIT",
+  "author": {
+    "name": "James Carr"
+  },
+  "engines": {
+    "orca": ">=1.4.276"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "panels": [
+      {
+        "id": "zapier",
+        "title": "Zapier",
+        "icon": "zap",
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
+    ],
+    "statusBarItems": [
+      {
+        "id": "zapier",
+        "text": "Zapier",
+        "icon": "zap",
+        "tooltip": "Zapier: open the Zapier panel to connect"
+      }
+    ],
+    "mcpServers": [
+      {
+        "name": "zapier",
+        "command": "npx",
+        "args": ["-y", "@zapier/zapier-sdk-cli@0.98.1", "mcp"]
+      }
+    ]
+  }
+}
